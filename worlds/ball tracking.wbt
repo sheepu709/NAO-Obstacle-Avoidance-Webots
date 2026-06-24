@@ -1,0 +1,40 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/samples/contests/robocup/protos/RobocupSoccerField.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/balls/protos/Ball.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation -0.5773502691896258 0.5773502691896258 0.5773502691896258 2.0944
+  position -8.381123324621899e+133 -8.381147024097596e+133 -2.964009265609019e+139
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RobocupSoccerField {
+  translation -0.61 0 0
+}
+E-puck {
+  hidden position_0_0 399.3574089971439
+  hidden position_0_1 399.10640158224186
+  hidden linearVelocity_0 -1.7339887593001954e-07 -0.0020994597904183125 -5.823615737160488e-08
+  hidden angularVelocity_0 2.842994705539435e-05 -6.857529939750934e-07 -0.05184970184847991
+  hidden rotation_1 0 -1 0 2.7664506623496137
+  hidden linearVelocity_1 0.0013424801502987726 -0.00221777966155363 7.137800262846591e-07
+  hidden angularVelocity_1 0.11131553776943433 1.251557460720475 -0.05196463282517786
+  hidden rotation_2 0 -1 0 3.017458077251676
+  hidden linearVelocity_2 -0.001342778823854359 -0.001979287039194897 -8.016923604081822e-07
+  hidden angularVelocity_2 0.09853951861006482 1.107702331741076 -0.05193889054939036
+  translation 6.953227742437229 -0.05144053492337813 0.009958712161115855
+  rotation -0.001533743624827885 -0.045713026948589856 -0.9989534357504812 0.08972337886129167
+  controller "e-puck"
+}
+Ball {
+  translation 0.43191336047919526 0.40696984807588965 0.04241367199779161
+  rotation 0.0016050589514745612 -0.02277069366687571 0.9997394256983625 0.14062128521647782
+}

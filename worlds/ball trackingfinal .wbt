@@ -1,0 +1,163 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/robotstadium/protos/RobotstadiumSoccerField.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/obstacles/protos/OilBarrel.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/softbank/nao/protos/Nao.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation 0.13685713204420177 -0.9668217163075176 -0.21569861910736057 5.121642735799911
+  position -2.7754969033317476 -0.46002502976242016 6.709291494396221
+  follow "e-puck"
+  followType "None"
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RobotstadiumSoccerField {
+}
+OilBarrel {
+  translation -0.14 -1.32 0.439998
+  rotation 0 1 0 4.692820414042842e-06
+  name "oil barrel(4)"
+}
+OilBarrel {
+  translation 0.13 1.1 0.44
+  name "oil barrel(3)"
+}
+OilBarrel {
+  translation -1.01 0.09 0.44
+  rotation -1.27237e-14 1 9.58979e-09 3.14159
+  name "oil barrel(1)"
+}
+OilBarrel {
+  translation 1.17 0.36 0.439993
+  rotation 0 1 0 4.692820414042842e-06
+  name "oil barrel(2)"
+}
+Nao {
+  hidden position_0_0 4.1542581614126487e-10
+  hidden position2_0_0 -3.259832764577911e-08
+  hidden position_0_1 1.2800101648796893
+  hidden position2_0_1 -5.350000111232044e-05
+  hidden position_0_2 1.4979702062303744
+  hidden position2_0_2 -1.3733262005878904e-07
+  hidden position_0_3 -8.268780867792813e-07
+  hidden position_0_4 2.039920238283699e-07
+  hidden translation_11 0 0 0.1265
+  hidden rotation_11 2.0769604343671023e-10 -0.9999188079639401 0.01274274224700009 2.9802322387695313e-08
+  hidden translation_18 0 -0.098 0.1
+  hidden rotation_18 -2.67500005357056e-05 0.9999999989968206 -3.5927659208949665e-05 1.2800101658407543
+  hidden position_18_0 -1.1389314545629919e-07
+  hidden translation_19 0.105 -0.015 0
+  hidden rotation_19 -0.9999999999999999 0 0 1.1542389828584842e-07
+  hidden position_19_0 -2.229700429196873e-09
+  hidden translation_20 0 0 0
+  hidden rotation_20 0 0 1 0
+  hidden position_20_0 3.955161864927499e-08
+  hidden translation_21 0.05595 0 0
+  hidden rotation_21 1 0 0 4.2146848510894035e-08
+  hidden position_21_0 7.19696718846083e-10
+  hidden position_21_1 7.197408639093875e-10
+  hidden position_21_2 2.3209666934608783e-10
+  hidden translation_22 0.069 -0.013 -0.005
+  hidden rotation_22 0 0.9999999999999999 0 0.959999997820751
+  hidden position_22_0 4.065771584183812e-10
+  hidden translation_23 0.014 0 0
+  hidden rotation_23 0 1 0 0.9599999987463749
+  hidden position_23_0 6.269799213157337e-11
+  hidden translation_24 0.014 0 0
+  hidden rotation_24 0 1 0 0.9599999997848144
+  hidden translation_25 0.069 0.013 -0.005
+  hidden rotation_25 0 1 0 0.959999997820673
+  hidden position_25_0 4.0669401748662286e-10
+  hidden translation_26 0.014 0 0
+  hidden rotation_26 0 0.9999999999999999 0 0.9599999987461927
+  hidden position_26_0 6.270188453579225e-11
+  hidden translation_27 0.014 0 0
+  hidden rotation_27 0 1 0 0.9599999997848356
+  hidden translation_28 0.049 0 -0.026
+  hidden rotation_28 0 1 0 0
+  hidden position_28_0 1.0116056126116759e-10
+  hidden translation_29 0.014 0 0
+  hidden rotation_29 0 -1 0 0.9599999996522005
+  hidden translation_30 0 0.098 0.1
+  hidden rotation_30 -6.866631002939428e-08 0.999999999999995 -7.385836453279211e-08 1.4979702062303792
+  hidden position_30_0 2.9018597426437474e-08
+  hidden translation_31 0.105 0.015 0
+  hidden rotation_31 0.9999999999999999 0 0 2.9802322387695313e-08
+  hidden position_31_0 -3.57445507259035e-08
+  hidden translation_32 0 0 0
+  hidden rotation_32 0 0 -1 2.9802322387695313e-08
+  hidden position_32_0 5.01186083770322e-08
+  hidden translation_33 0.05595 0 0
+  hidden rotation_33 1 0 0 5.16191365590357e-08
+  hidden position_33_0 7.650581152130131e-10
+  hidden position_33_1 7.651175150883527e-10
+  hidden position_33_2 1.0500340819551303e-10
+  hidden translation_34 0.069 -0.013 -0.005
+  hidden rotation_34 0 1 0 0.959999997701781
+  hidden position_34_0 3.4173585644782006e-10
+  hidden translation_35 0.014 0 0
+  hidden rotation_35 0 1 0 0.9599999989736323
+  hidden position_35_0 3.147678501808717e-11
+  hidden translation_36 0.014 0 0
+  hidden rotation_36 0 1 0 0.9599999998922243
+  hidden translation_37 0.069 0.013 -0.005
+  hidden rotation_37 0 0.9999999999999999 0 0.9599999977017026
+  hidden position_37_0 3.4178303962900544e-10
+  hidden translation_38 0.014 0 0
+  hidden rotation_38 0 1 0 0.9599999989735789
+  hidden position_38_0 3.151178954979501e-11
+  hidden translation_39 0.014 0 0
+  hidden rotation_39 0 1 0 0.9599999998921883
+  hidden translation_40 0.049 0 -0.026
+  hidden rotation_40 0 1 0 0
+  hidden position_40_0 8.303336659009231e-11
+  hidden translation_41 0.014 0 0
+  hidden rotation_41 0 -1 0 0.9599999997172354
+  hidden translation_42 0 -0.05 -0.085
+  hidden rotation_42 0 -0.7071067811865476 -0.7071067811865476 8.269808844036882e-07
+  hidden position_42_0 0.08423823192933957
+  hidden translation_43 0 0 0
+  hidden rotation_43 1 0 0 0.0842382319293398
+  hidden position_43_0 -0.5172507602882288
+  hidden translation_44 0 0 0
+  hidden rotation_44 0 -1 0 0.5172507602882285
+  hidden position_44_0 1.035626267992614
+  hidden translation_45 0 0 -0.1
+  hidden rotation_45 0 1 0 1.035626267992614
+  hidden position_45_0 -0.5185347096521272
+  hidden translation_46 0 0 -0.1029
+  hidden rotation_46 0 -1 0 0.5185347096521269
+  hidden position_46_0 -0.08424334638776793
+  hidden translation_47 0 0 0
+  hidden rotation_47 -1 0 0 0.0842433463877705
+  hidden translation_48 0.020012052167035943 -0.00704688954017707 -0.04079617227592831
+  hidden rotation_48 1.1003301130331966e-06 1.4708912284445322e-07 0.9999999999993838 -3.1415849334773998
+  hidden translation_52 0 0.05 -0.085
+  hidden rotation_52 0 0.7071067811865476 -0.7071067811865476 2.043144285798385e-07
+  hidden position_52_0 0.08424654999812166
+  hidden translation_53 0 0 0
+  hidden rotation_53 1 0 0 0.08424654999812216
+  hidden position_53_0 -0.5172491169783766
+  hidden translation_54 0 0 0
+  hidden rotation_54 0 -1 0 0.5172491169783766
+  hidden position_54_0 1.0356266985990477
+  hidden translation_55 0 0 -0.1
+  hidden rotation_55 0 1 0 1.0356266985990477
+  hidden position_55_0 -0.5185344088562175
+  hidden translation_56 0 0 -0.1029
+  hidden rotation_56 0 -1 0 0.5185344088562175
+  hidden position_56_0 -0.08424134732588237
+  hidden translation_57 0 0 0
+  hidden rotation_57 -1 0 0 0.08424134732588368
+  hidden translation_58 0.019996114536606324 0.007048168029334723 -0.04079978570848052
+  hidden rotation_58 1.220184882908416e-06 3.869276819827642e-08 0.9999999999992549 -3.1415865031545893
+  translation 0.000961255 -0.0390637 0.300912
+  rotation 0.00039731717256614036 -0.0008968318026400267 0.9999995189157753 2.050465476258839
+}

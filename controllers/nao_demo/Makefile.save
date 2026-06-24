@@ -1,0 +1,16 @@
+WEBOTS_HOME=/Applications/Webots.app/Contents
+
+C_SOURCES=nao_demo.c
+
+INCLUDE=-I$(WEBOTS_HOME)/include/controller/c
+
+LIBRARIES=-L$(WEBOTS_HOME)/lib/controller -lController
+
+nao_demo:
+	gcc $(C_SOURCES) $(INCLUDE) $(LIBRARIES) -o nao_demo
+
+clean:
+	rm -f nao_demo
+WEBOTS_HOME=/Applications/Webots.app/Contents
+
+include $(WEBOTS_HOME)/resources/Makefile.include
